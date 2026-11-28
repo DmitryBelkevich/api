@@ -6104,11 +6104,13 @@
     "text": "Pop, Dance/Дискотека Авария/Дискотека Авария - Новогодняя.html",
     "score": "",
     "playback": "https://drive.google.com/drive/folders/15QMGfvo6vmVxuNskbmpU8McqrpUcJMF3?usp=drive_link",
+    "key": "Gm",
     "instruments": [
       {
         "title": "Instrument"
       }
     ],
+    "new": true,
     "visible": true
   },
   {

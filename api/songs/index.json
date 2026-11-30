@@ -3525,10 +3525,10 @@
   },
   {
     "id": 182,
-    "band": "Ляпис Трубецкой", "title": "Воины а",
+    "band": "Ляпис Трубецкой", "title": "Воины света",
     "genre": "Rock, Punk",
     "raiting": 3,
-    "text": "Rock, Punk/Ляпис Трубецкой/Ляпис Трубецкой - Воины а.html",
+    "text": "Rock, Punk/Ляпис Трубецкой/Ляпис Трубецкой - Воины света.html",
     "score": "https://drive.google.com/file/d/1hq4QGkXIz_MMJiWPdVO7X2iV8rCFTkyR/view?usp=drive_link",
     "playback": "https://drive.google.com/drive/folders/1HSMCPKfA2_nZ22DBqnOFuw02Bla6BwOh?usp=drive_link",
     "key": "Am",
@@ -5358,6 +5358,9 @@
     "instruments": [
       {
         "title": "Instrument"
+      },
+      {
+        "title": "5-string Bass Guitar"
       }
     ],
     "visible": true
@@ -6104,11 +6107,13 @@
     "text": "Pop, Dance/Дискотека Авария/Дискотека Авария - Новогодняя.html",
     "score": "",
     "playback": "https://drive.google.com/drive/folders/15QMGfvo6vmVxuNskbmpU8McqrpUcJMF3?usp=drive_link",
+    "key": "Gm",
     "instruments": [
       {
         "title": "Instrument"
       }
     ],
+    "new": true,
     "visible": true
   },
   {

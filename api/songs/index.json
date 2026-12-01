@@ -4995,7 +4995,7 @@
     ],
     "visible": true
   },
-
+  
   {
     "id": 353,
     "band": "Pixies", "title": "Where Is My Mind?",
@@ -5008,6 +5008,29 @@
     "instruments": [
       {
         "title": "Guitar"
+      },
+      {
+        "title": "Bass Guitar"
+      }
+    ],
+    "new": true,
+    "visible": true
+  },
+  {
+    "id": 339,
+    "band": "Kentukki", "title": "Замигает свет",
+    "tags": ["Кентукки"],
+    "genre": "New tracks",
+    "raiting": 3,
+    "text": "Indie/Kentukki/Kentukki - Замигает свет.html",
+    "score": "",
+    "playback": "https://drive.google.com/drive/folders/1UpFMtP0W17zr7I80hJBbt7QRqj4_hj1R?usp=drive_link",
+    "key": "A#m",
+    "instruments": [
+      {
+        "title": "Guitar",
+        "key": "Am",
+        "capo": 1
       },
       {
         "title": "Bass Guitar"
@@ -6722,29 +6745,6 @@
         "title": "Instrument"
       }
     ],
-    "visible": true
-  },
-  {
-    "id": 339,
-    "band": "Kentukki", "title": "Замигает свет",
-    "tags": ["Кентукки"],
-    "genre": "New tracks",
-    "raiting": 3,
-    "text": "Rap, Hip-hop/Kentukki/Kentukki - Замигает свет.html",
-    "score": "",
-    "playback": "https://drive.google.com/drive/folders/1UpFMtP0W17zr7I80hJBbt7QRqj4_hj1R?usp=drive_link",
-    "key": "A#m",
-    "instruments": [
-      {
-        "title": "Guitar",
-        "key": "Am",
-        "capo": 1
-      },
-      {
-        "title": "Bass Guitar"
-      }
-    ],
-    "new": true,
     "visible": true
   },
   {

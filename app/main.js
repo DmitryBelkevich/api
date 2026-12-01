@@ -43,6 +43,9 @@ async function main() {
 
   const missingIds = findMissing(ids);
   console.log("missing ids:", missingIds);
+
+  console.log("min id:", Math.min(...ids));
+  console.log("max id:", Math.max(...ids));
 }
 
 const app = main();

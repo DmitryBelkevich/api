@@ -481,12 +481,12 @@
     "instruments": [
       {
         "title": "Guitar",
-        "key": "Fm",
+        "key": "F#m",
         "tuning": ["D#", "G#", "C#", "F#", "A#", "D#"]
       },
       {
         "title": "Bass Guitar",
-        "key": "Fm",
+        "key": "F#m",
         "tuning": ["D#", "G#", "C#", "F#"]
       }
     ],

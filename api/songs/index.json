@@ -7534,6 +7534,26 @@
     ],
     "visible": true
   },
+
+  ,
+  {
+    "id": 332,
+    "band": "John Williams", "title": "Carol of the Bells",
+    "tags": [],
+    "genre": "OST",
+    "raiting": 3,
+    "text": "OST/John Williams - Carol of the Bells.html",
+    "score": "",
+    "playback": "",
+    "key": "G#m",
+    "instruments": [
+      {
+        "title": "Instrument"
+      }
+    ],
+    "new": true,
+    "visible": true
+  },
   
   {
     "id": 0,

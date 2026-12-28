@@ -5676,7 +5676,13 @@
     "key": "Fm",
     "instruments": [
       {
-        "title": "Instrument"
+        "title": "Guitar",
+        "key": "F#m",
+        "tuning": ["D#", "G#", "C#", "F#", "A#", "D#"]
+      },
+      {
+        "title": "Bass Guitar",
+        "tuning": ["D#", "G#", "C#", "F#"]
       }
     ],
     "visible": true
@@ -5693,7 +5699,9 @@
     "key": "C#m",
     "instruments": [
       {
-        "title": "Instrument"
+        "title": "Bass Guitar",
+        "key": "Dm",
+        "tuning": ["D#", "G#", "C#", "F#"]
       }
     ],
     "visible": true
@@ -5743,7 +5751,14 @@
     "key": "Fm",
     "instruments": [
       {
-        "title": "Instrument"
+        "title": "Guitar",
+        "key": "F#m",
+        "tuning": ["D#", "G#", "C#", "F#", "A#", "D#"]
+      },
+      {
+        "title": "Bass Guitar",
+        "key": "F#m",
+        "tuning": ["D#", "G#", "C#", "F#"]
       }
     ],
     "visible": true

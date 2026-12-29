@@ -5715,10 +5715,12 @@
     "text": "Pop, Dance/t.A.T.u/t.A.T.u. - Не верь, не бойся, не проси.html",
     "score": "https://drive.google.com/file/d/1UTdpbrr36hVQvObUSzEfv4BINnagj7hR/view?usp=drive_link",
     "playback": "https://drive.google.com/drive/folders/12y4Q49X-m83y8NwTtuJXf5ej7E8lzYMp?usp=drive_link",
-    "key": "",
+    "key": "Bbm",
     "instruments": [
       {
-        "title": "Instrument"
+        "title": "Bass Guitar",
+        "key": "Bm",
+        "tuning": ["D#", "G#", "C#", "F#"]
       }
     ],
     "new": true,
